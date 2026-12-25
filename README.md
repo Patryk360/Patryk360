@@ -43,7 +43,6 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 ![RethinkDB](https://img.shields.io/badge/RethinkDB-3A3A3A?style=for-the-badge)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
@@ -63,7 +62,7 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 
 ## Czym się interesuję
 
-`Automatyka` • `Robotics` • `IoT` • `Raspberry Pi` • `ESP32` • `Drony FPV` • `Modelarstwo RC` • `Game development` • `Self-hosting` • `Szachy`
+`Automatyka` • `Robotics` • `IoT` • `Raspberry Pi` • `ESP32` • `Drony FPV` • `Modelarstwo RC` • `Game development` • `Self-hosting`
 
 ## Statystyki GitHub
 
