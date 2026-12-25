@@ -16,7 +16,7 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 ## O mnie
 
 - 🎓 Studiuję **Automatykę i Robotykę** na Politechnice Morskiej w Szczecinie.
-- 💻 Programuję głównie w **JavaScripcie, Go, Pythonie, Javie i C#**.
+- 💻 Programuję głównie w **JavaScript, Go, Pythonie, Javie i C#**.
 - 🤖 Tworzę boty Discord, aplikacje webowe i mobilne oraz projekty IoT.
 - 🍓 Lubię Raspberry Pi, ESP32, automatykę, modelarstwo RC i drony.
 - 🎮 Pracuję nad własną grą **The Dark Side** w Unity.
@@ -43,6 +43,7 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 ![RethinkDB](https://img.shields.io/badge/RethinkDB-3A3A3A?style=for-the-badge)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
@@ -51,10 +52,16 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 
 | Projekt | Opis | Technologie |
 | --- | --- | --- |
-| 🤖 [EdwardBot](https://beta.edwardbot.pl/) | Rozbudowany bot Discord z dashboardem, ekonomią, muzyką i systemem ustawień serwerów | JavaScript, Node.js, RethinkDB |
+| 🤖 [EdwardBot](https://edwardbot.com.pl/) | Bot Discord 2.0 z panelem WWW, muzyką, ekonomią, zwierzakami i ustawieniami serwera przez AI | JavaScript, Node.js, RethinkDB |
 | 🪶 [EdwardBot LITE](https://github.com/Edward-Developers/EdwardBot_LITE) | Lekka wersja bota Discord | Go, discordgo, Lavalink |
+| 🖥️ nodehost | Własny hosting aplikacji Node.js: panel i API do wdrażania projektów na swoich maszynach | Node.js, Express |
+| 💬 [not-clever-bot](https://github.com/Patryk360/not-clever-bot) | Webowy chatbot AI z kontami użytkowników i weryfikacją e-mail | Node.js, Express, RethinkDB |
 | 🌑 [The Dark Side](https://github.com/Patryk360/The_Dark_Side) | Fabularna gra 3D o misji księżycowej i anomalii prowadzącej na inną planetę | Unity, C# |
-| 🗓️ PM Schedule | Aplikacja i API do planu zajęć, pociągów, tramwajów i dojazdów na uczelnię | Kotlin, TypeScript, Fastify |
+| 🎲 [The Dark Side Adventure](https://game.patrykp.com.pl/) | Przeglądarkowa gra 2D, prequel The Dark Side | JavaScript, Node.js |
+| 📦 [Karton Simulator](https://github.com/Dream-Beyond-Studio/KartonSimulator) | Gra 3D, w której sterujesz kartonem niesionym podmuchami wiatru | Unity, C# |
+| 🗓️ PM Dojazd | Aplikacja i API do planu zajęć, pociągów, tramwajów i dojazdów na uczelnię | Kotlin, TypeScript, Fastify |
+| 🎯 [Wiatrówka](https://github.com/Patryk360/wiatrowka-app) | Aplikacja Android do treningu strzeleckiego z mapą, dziennikiem sesji i tarczą ESP32 | Kotlin, MicroPython |
+| 🌦️ [B.A.B.A.](https://github.com/Patryk360/baba-weather-station) | Stacja pogodowa LoRa z bramką i stroną z pomiarami | MicroPython, LoRa |
 | 🎬 media-server | PWA do zarządzania i odtwarzania mediów na Raspberry Pi | Node.js, Express |
 | 👻 Herobrine | Plugin Minecraft przywołujący Herobrine'a za pomocą totemu | Kotlin, Paper |
 | 📻 radio-list | Lista bezpośrednich strumieni radiowych wykorzystywana przez boty Discord | JSON |
@@ -62,7 +69,7 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 
 ## Czym się interesuję
 
-`Automatyka` • `Robotics` • `IoT` • `Raspberry Pi` • `ESP32` • `Drony FPV` • `Modelarstwo RC` • `Game development` • `Self-hosting`
+`Automatyka` • `Robotics` • `IoT` • `Raspberry Pi` • `ESP32` • `Drony FPV` • `Modelarstwo RC` • `Game development` • `Self-hosting` • `Szachy`
 
 ## Statystyki GitHub
 
