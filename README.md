@@ -20,7 +20,6 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 - 🤖 Tworzę boty Discord, aplikacje webowe i mobilne oraz projekty IoT.
 - 🍓 Lubię Raspberry Pi, ESP32, automatykę, modelarstwo RC i drony.
 - 🎮 Pracuję nad własną grą **The Dark Side** w Unity.
-- ♟️ Sporty ekstremalne? Głównie szachy.
 
 > Tak, nazwę ukradłem włoskiemu bankowi, ale kod piszę już całkowicie własny.
 
@@ -43,7 +42,6 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 ![RethinkDB](https://img.shields.io/badge/RethinkDB-3A3A3A?style=for-the-badge)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
@@ -59,17 +57,16 @@ Buduję boty, aplikacje, gry i urządzenia, które łączą kod ze światem fizy
 | 🌑 [The Dark Side](https://github.com/Patryk360/The_Dark_Side) | Fabularna gra 3D o misji księżycowej i anomalii prowadzącej na inną planetę | Unity, C# |
 | 🎲 [The Dark Side Adventure](https://game.patrykp.com.pl/) | Przeglądarkowa gra 2D, prequel The Dark Side | JavaScript, Node.js |
 | 📦 [Karton Simulator](https://github.com/Dream-Beyond-Studio/KartonSimulator) | Gra 3D, w której sterujesz kartonem niesionym podmuchami wiatru | Unity, C# |
-| 🗓️ PM Dojazd | Aplikacja i API do planu zajęć, pociągów, tramwajów i dojazdów na uczelnię | Kotlin, TypeScript, Fastify |
+| 🗓️ [PM Dojazd](https://patrykp.com.pl/pm-dojazd) | Aplikacja i API do planu zajęć, pociągów, tramwajów i dojazdów na uczelnię | Kotlin, TypeScript, Fastify |
 | 🎯 [Wiatrówka](https://github.com/Patryk360/wiatrowka-app) | Aplikacja Android do treningu strzeleckiego z mapą, dziennikiem sesji i tarczą ESP32 | Kotlin, MicroPython |
 | 🌦️ [B.A.B.A.](https://github.com/Patryk360/baba-weather-station) | Stacja pogodowa LoRa z bramką i stroną z pomiarami | MicroPython, LoRa |
 | 🎬 media-server | PWA do zarządzania i odtwarzania mediów na Raspberry Pi | Node.js, Express |
 | 👻 Herobrine | Plugin Minecraft przywołujący Herobrine'a za pomocą totemu | Kotlin, Paper |
 | 📻 radio-list | Lista bezpośrednich strumieni radiowych wykorzystywana przez boty Discord | JSON |
-| 🕹️ [Pilot](https://github.com/Patryk360/Pilot) | Aplikacja Android do sterowania Raspberry Pi Pico | Android |
 
 ## Czym się interesuję
 
-`Automatyka` • `Robotics` • `IoT` • `Raspberry Pi` • `ESP32` • `Drony FPV` • `Modelarstwo RC` • `Game development` • `Self-hosting` • `Szachy`
+`Automatyka` • `Robotics` • `IoT` • `Raspberry Pi` • `ESP32` • `Drony FPV` • `Modelarstwo RC` • `Game development` • `Self-hosting`
 
 ## Statystyki GitHub
 
